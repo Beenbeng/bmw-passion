@@ -1,0 +1,120 @@
+<!--
+BMW Passion — Full static site (HTML / CSS / JS)
+Files included below as separate code blocks. Save each file in a folder, open index.html in your browser.
+Assets: create an `assets/` folder with images and an optional `assets/hero.mp4` video for the hero background.
+
+Pages:
+- index.html
+- history.html
+- models.html
+- galerie.html
+- contact.html
+- quiz.html
+- css/style.css
+- js/script.js
+
+Designed: dark, luxurious, Bugatti-inspired hero video background, smooth transitions, quiz, lightbox gallery.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BMW Passion</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/logo.png" alt="BMW Passion" class="logo">
+      <h1>BMW Passion</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="history.html">History</a>
+      <a href="models.html">Models</a>
+      <a href="galerie.html">Gallery</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="contact.html" class="contact-btn">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <!-- Hero with video background (replace assets/hero.mp4) -->
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="assets/hero.jpg">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h2>Engineering. Performance. Emotion.</h2>
+      <p>Discover the legacy and modern marvels of BMW.</p>
+      <div class="hero-actions">
+        <a class="btn" href="models.html">Explore Models</a>
+        <a class="btn ghost" href="history.html">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="intro grid">
+      <div>
+        <h3>Iconic design, relentless innovation</h3>
+        <p>BMW Passion brings you crisp profiles, technical specs and stories behind the brand. From classic roadsters to modern electric masterpieces.</p>
+        <a href="galerie.html" class="link">View the gallery →</a>
+      </div>
+      <div class="feature-cards">
+        <article class="card">
+          <img src="assets/model-thumb-1.jpg" alt="Model Thumb">
+          <h4>Featured Model</h4>
+          <p>Discover performance specs and exclusive images.</p>
+        </article>
+        <article class="card">
+          <img src="assets/history-thumb.jpg" alt="History">
+          <h4>Heritage</h4>
+          <p>Timelines, milestones and engineering breakthroughs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="highlight">
+      <h3>Quick Quiz</h3>
+      <p>Think you know BMW? <a href="quiz.html" class="link">Try the quiz →</a></p>
+    </section>
+
+    <section class="latest grid">
+      <article>
+        <h4>Latest Models</h4>
+        <p>Clean, modern cards with spec highlights — click through to full model pages.</p>
+      </article>
+      <article>
+        <h4>Design & Technology</h4>
+        <p>Exploring aerodynamics, materials and electric powertrain innovations.</p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p>&copy; <span id="year"></span> BMW Passion — All rights reserved.</p>
+    </div>
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">✕</button>
+    <img class="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+```
+
